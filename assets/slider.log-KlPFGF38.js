@@ -1,0 +1,2 @@
+import{j as o,M as r}from"./blocks-CDis0TLU.js";import{useMDXComponents as s}from"./index-BXrhkaaI.js";import{S as m}from"./slider.stories-BoKueloB.js";import"./iframe-DY25U7dU.js";import"./preload-helper-PPVm8Dsz.js";import"./_commonjsHelpers-CqkleIqs.js";import"./storybook-decorators-DSS85Rnr.js";function e(t){return o.jsxs(o.Fragment,{children:[o.jsx(r,{of:m,name:"Changelog"}),`
+`,o.jsx("component-changelog",{component:"dss-slider"})]})}function j(t={}){const{wrapper:n}={...s(),...t.components};return n?o.jsx(n,{...t,children:o.jsx(e,{...t})}):e()}export{j as default};

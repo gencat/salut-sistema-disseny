@@ -1,0 +1,2 @@
+import{j as n,M as r}from"./blocks-CDis0TLU.js";import{useMDXComponents as s}from"./index-BXrhkaaI.js";import"./iframe-DY25U7dU.js";import"./preload-helper-PPVm8Dsz.js";import"./_commonjsHelpers-CqkleIqs.js";function e(t){return n.jsxs(n.Fragment,{children:[n.jsx(r,{title:"Foundations/Colors",name:"Changelog",parameters:{previewTabs:{canvas:{hidden:!0}}}}),`
+`,n.jsx("component-changelog",{component:"css_colors"})]})}function u(t={}){const{wrapper:o}={...s(),...t.components};return o?n.jsx(o,{...t,children:n.jsx(e,{...t})}):e()}export{u as default};

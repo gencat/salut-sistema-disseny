@@ -1,0 +1,2 @@
+import{j as t,M as r}from"./blocks-CDis0TLU.js";import{useMDXComponents as s}from"./index-BXrhkaaI.js";import{S as m}from"./input.stories-APAw_m_g.js";import"./iframe-DY25U7dU.js";import"./preload-helper-PPVm8Dsz.js";import"./_commonjsHelpers-CqkleIqs.js";import"./storybook-decorators-DSS85Rnr.js";function e(o){return t.jsxs(t.Fragment,{children:[t.jsx(r,{of:m,name:"Changelog"}),`
+`,t.jsx("component-changelog",{component:"dss-input"})]})}function j(o={}){const{wrapper:n}={...s(),...o.components};return n?t.jsx(n,{...o,children:t.jsx(e,{...o})}):e()}export{j as default};
