@@ -1,2 +1,0 @@
-import{j as o,M as r}from"./blocks-CDis0TLU.js";import{useMDXComponents as s}from"./index-BXrhkaaI.js";import{S as m}from"./icon.stories-D7HMbUz-.js";import"./iframe-DY25U7dU.js";import"./preload-helper-PPVm8Dsz.js";import"./_commonjsHelpers-CqkleIqs.js";function e(n){return o.jsxs(o.Fragment,{children:[o.jsx(r,{of:m,name:"Changelog"}),`
-`,o.jsx("component-changelog",{component:"dss-icon"})]})}function f(n={}){const{wrapper:t}={...s(),...n.components};return t?o.jsx(t,{...n,children:o.jsx(e,{...n})}):e()}export{f as default};

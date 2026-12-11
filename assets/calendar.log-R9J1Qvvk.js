@@ -1,2 +1,0 @@
-import{j as n,M as r}from"./blocks-CDis0TLU.js";import{useMDXComponents as s}from"./index-BXrhkaaI.js";import{S as m}from"./calendar.stories-BuudLe7X.js";import"./iframe-DY25U7dU.js";import"./preload-helper-PPVm8Dsz.js";import"./_commonjsHelpers-CqkleIqs.js";function e(o){return n.jsxs(n.Fragment,{children:[n.jsx(r,{of:m,name:"Changelog"}),`
-`,n.jsx("component-changelog",{component:"dss-calendar"})]})}function f(o={}){const{wrapper:t}={...s(),...o.components};return t?n.jsx(t,{...o,children:n.jsx(e,{...o})}):e()}export{f as default};

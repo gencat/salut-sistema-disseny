@@ -1,0 +1,2 @@
+import{j as o,M as r}from"./blocks-BVMeGYU0.js";import{useMDXComponents as s}from"./index-C1STPJ1w.js";import{S as m}from"./elevation.stories-CHWHIvGI.js";import"./iframe-BUI5KQ5F.js";import"./preload-helper-PPVm8Dsz.js";import"./_commonjsHelpers-CqkleIqs.js";function e(t){return o.jsxs(o.Fragment,{children:[o.jsx(r,{of:m,name:"Changelog"}),`
+`,o.jsx("component-changelog",{component:"css_elevations"})]})}function f(t={}){const{wrapper:n}={...s(),...t.components};return n?o.jsx(n,{...t,children:o.jsx(e,{...t})}):e()}export{f as default};

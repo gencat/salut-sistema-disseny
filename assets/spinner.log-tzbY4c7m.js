@@ -1,0 +1,2 @@
+import{j as n,M as r}from"./blocks-BVMeGYU0.js";import{useMDXComponents as s}from"./index-C1STPJ1w.js";import{S as m}from"./spinner.stories-Yd7IRNbC.js";import"./iframe-BUI5KQ5F.js";import"./preload-helper-PPVm8Dsz.js";import"./_commonjsHelpers-CqkleIqs.js";import"./storybook-decorators-DSS85Rnr.js";function e(o){return n.jsxs(n.Fragment,{children:[n.jsx(r,{of:m,name:"Changelog"}),`
+`,n.jsx("component-changelog",{component:"dss-spinner"})]})}function j(o={}){const{wrapper:t}={...s(),...o.components};return t?n.jsx(t,{...o,children:n.jsx(e,{...o})}):e()}export{j as default};

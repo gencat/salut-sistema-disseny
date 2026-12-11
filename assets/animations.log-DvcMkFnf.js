@@ -1,0 +1,2 @@
+import{j as n,M as r}from"./blocks-BVMeGYU0.js";import{useMDXComponents as s}from"./index-C1STPJ1w.js";import{S as m}from"./animations.stories-BZ3eg4QT.js";import"./iframe-BUI5KQ5F.js";import"./preload-helper-PPVm8Dsz.js";import"./_commonjsHelpers-CqkleIqs.js";function e(o){return n.jsxs(n.Fragment,{children:[n.jsx(r,{of:m,name:"Changelog"}),`
+`,n.jsx("component-changelog",{component:"css_animations"})]})}function f(o={}){const{wrapper:t}={...s(),...o.components};return t?n.jsx(t,{...o,children:n.jsx(e,{...o})}):e()}export{f as default};

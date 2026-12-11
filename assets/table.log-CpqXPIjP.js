@@ -1,0 +1,2 @@
+import{j as t,M as r}from"./blocks-BVMeGYU0.js";import{useMDXComponents as s}from"./index-C1STPJ1w.js";import{S as m}from"./table.stories-rvyNGYiu.js";import"./iframe-BUI5KQ5F.js";import"./preload-helper-PPVm8Dsz.js";import"./_commonjsHelpers-CqkleIqs.js";function e(o){return t.jsxs(t.Fragment,{children:[t.jsx(r,{of:m,name:"Changelog"}),`
+`,t.jsx("component-changelog",{component:"dss-table"})]})}function f(o={}){const{wrapper:n}={...s(),...o.components};return n?t.jsx(n,{...o,children:t.jsx(e,{...o})}):e()}export{f as default};

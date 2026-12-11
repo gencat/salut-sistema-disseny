@@ -1,2 +1,0 @@
-import{j as t,M as r}from"./blocks-CDis0TLU.js";import{useMDXComponents as s}from"./index-BXrhkaaI.js";import{S as m}from"./header-menu-patient.stories-Cl_r4rKX.js";import"./iframe-DY25U7dU.js";import"./preload-helper-PPVm8Dsz.js";import"./_commonjsHelpers-CqkleIqs.js";function e(n){return t.jsxs(t.Fragment,{children:[t.jsx(r,{of:m,name:"Changelog"}),`
-`,t.jsx("component-changelog",{component:"dss-header-menu-patient"})]})}function f(n={}){const{wrapper:o}={...s(),...n.components};return o?t.jsx(o,{...n,children:t.jsx(e,{...n})}):e()}export{f as default};
